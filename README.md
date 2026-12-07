@@ -17,3 +17,10 @@ and Aspiring Data Analyst passionate about transforming raw data into meaningful
 Currently improving my skills in Python, SQL, and Data Analytics to build a successful career in the field of Data Analytics.
 ## 📊 My Learning Journey
 Starting my journey in Data Analytics with Python and SQL.
+## 📈 My Data Analytics Roadmap
+
+- [ ] Learn Python libraries (Pandas, NumPy)
+- [ ] Practice SQL queries
+- [ ] Learn Excel
+- [ ] Explore Power BI
+- [ ] Build real-world projects
